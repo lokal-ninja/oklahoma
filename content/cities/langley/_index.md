@@ -1,6 +1,6 @@
 ---
 title: Langley
 url: /langley/
-latitude: 36.48
-longitude: -95.057
+latitude: 36.486
+longitude: -95.061
 ---

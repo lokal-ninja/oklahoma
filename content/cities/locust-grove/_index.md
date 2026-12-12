@@ -1,6 +1,6 @@
 ---
 title: Locust Grove
 url: /locust-grove/
-latitude: 36.199
-longitude: -95.158
+latitude: 36.2
+longitude: -95.164
 ---
